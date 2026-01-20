@@ -1,0 +1,5 @@
+{
+  "name": "Morya Self Drive Car",
+  "description": "A premium car rental application inspired by Morya Self Drive services, featuring a fleet of diesel vehicles for 12-hour and 24-hour rentals with AI-powered trip planning assistance.",
+  "requestFramePermissions": []
+}
